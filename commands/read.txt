@@ -1,0 +1,3 @@
+kubectl describe pod nginx-pod -n nginx : pods details
+kubectl exec -it nginx-pod -n nginx --bash : inside pods
+
